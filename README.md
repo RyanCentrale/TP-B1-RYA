@@ -124,6 +124,11 @@ git status
 
 Chaque étudiant modifie le fichier `README.md` en ajoutant une courte présentation de son travail. Enregistrez ensuite vos modifications dans un commit :
 
+Présentation personnelle
+Nom : ZHENG DANXU
+Branche Git : DANXU
+
+
 ```bash
 git add README.md
 git commit -m "Ajout de ma présentation"
